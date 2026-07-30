@@ -1,7 +1,6 @@
 # Hi, I'm Mati 👋
 
-I’m a 4th-year Computer Engineering student at FIUBA, expecting to graduate next year.  
-Passionate about coding and continuous learning, I work with various programming languages including Java, Rust, Go, C++, Python, and Scala.
+Software Engineer Trainee at GlobalLogic and final-semester Computer Engineering student at the University of Buenos Aires, graduating in December 2026. Experience developing backend applications with Java and Spring Boot, frontend applications with React, and AI-powered solutions using LLMs, AI Agents, LangChain, LangGraph, and Retrieval-Augmented Generation (RAG). Passionate about distributed systems, scalable backend architectures, and AI engineering.
 
 ## About Me
 
