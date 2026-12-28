@@ -1,6 +1,6 @@
 # Hi, I'm Mati 👋
 
-Software Engineer Trainee at GlobalLogic and final-semester Computer Engineering student at the University of Buenos Aires, graduating in December 2026. Experience developing backend applications with Java and Spring Boot, frontend applications with React, and AI-powered solutions using LLMs, AI Agents, LangChain, LangGraph, and Retrieval-Augmented Generation (RAG). Passionate about distributed systems, scalable backend architectures, and AI engineering.
+Computer Engineer graduated from the University of Buenos Aires (UBA), currently working as a Software Engineer at Hitachi Digital. Experience developing backend applications with Java and Spring Boot, frontend applications with React, and AI-powered solutions using LLMs, AI Agents, LangChain, LangGraph, and Retrieval-Augmented Generation (RAG). Passionate about distributed systems, scalable backend architectures, and AI engineering.
 
 ## About Me
 
